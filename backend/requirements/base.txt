@@ -1,0 +1,32 @@
+# Core Django
+Django>=4.2,<5.0
+psycopg2-binary>=2.9.0
+python-dotenv>=1.0.0
+
+# Django REST Framework
+djangorestframework>=3.14.0
+drf-spectacular>=0.26.0
+
+# Security & CORS
+django-cors-headers>=4.0.0
+
+# Testing
+pytest>=7.0.0
+pytest-django>=4.5.0
+pytest-cov>=4.0.0
+factory-boy>=3.2.0
+
+# Code Quality
+black>=23.0.0
+flake8>=6.0.0
+isort>=5.12.0
+
+# Optional ML dependencies (for classification)
+# Uncomment if you want to use ML-based classification
+
+# For OpenAI/GPT-based classification (recommended for production)
+# openai>=1.0.0
+
+# For HuggingFace transformers-based classification
+# transformers>=4.30.0
+# torch>=2.0.0
